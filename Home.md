@@ -1,6 +1,6 @@
 Welcome to the Energy-Price-Project wiki!
 
-Team Members: Kyler Icaza (kicaza@angelo.edu), Max Perales (???)
+Team Members: Kyler Icaza (kicaza@angelo.edu), Max Perales (mperales9@angelo.edu)
 
 Project Repo: https://github.com/Kicaza563/Energy-Price-Project.git
 
@@ -18,4 +18,4 @@ Project Details: I plan to split the dataset by coloring each Sector, since each
 
 Possible Goals: Find out which fuel source is the most expensive, find which year has the least GDP deflator, find which sectors have the biggest price difference, predict how prices will change in 5 years, create a chart showing certain features prices.
 
-References: 
+References: https://nyserda.ny.gov is where the energy prices were primarily compiled.
